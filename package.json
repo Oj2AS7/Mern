@@ -1,0 +1,37 @@
+{
+  "name": "mern-expense-tracker",
+  "version": "1.0.0",
+  "description": "A full-stack expense tracking application built with MongoDB, Express.js, React, and Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "./start.sh",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": [
+    "expense-tracker",
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "typescript",
+    "charts",
+    "pdf-export"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mern-expense-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mern-expense-tracker/issues"
+  },
+  "homepage": "https://github.com/yourusername/mern-expense-tracker#readme"
+}
