@@ -8,7 +8,10 @@
     "install-all": "cd backend && npm install && cd ../frontend && npm install",
     "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
     "build": "cd frontend && npm run build",
-    "test": "cd backend && npm test && cd ../frontend && npm test"
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "configure-atlas": "node configure-atlas.js",
+    "test-atlas": "node test-atlas-connection.js",
+    "setup-database": "./setup-database.sh"
   },
   "keywords": [
     "expense-tracker",
@@ -33,5 +36,8 @@
   "bugs": {
     "url": "https://github.com/yourusername/mern-expense-tracker/issues"
   },
-  "homepage": "https://github.com/yourusername/mern-expense-tracker#readme"
+  "homepage": "https://github.com/yourusername/mern-expense-tracker#readme",
+  "dependencies": {
+    "mongodb": "^6.20.0"
+  }
 }
